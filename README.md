@@ -37,9 +37,9 @@
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Emas15&show_icons=true&theme=tokyonight&hide_border=true)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Emas15&theme=tokyonight)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Emas15&layout=compact&theme=tokyonight&hide_border=true)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Emas15&theme=tokyonight)
 
 ![Streak](https://streak-stats.demolab.com?user=Emas15&theme=tokyonight&hide_border=true)
 
